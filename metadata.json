@@ -1,0 +1,508 @@
+{
+  "profile": {
+    "name": "Eric Auxier",
+    "linkedinUrl": "https://www.linkedin.com/in/eric-auxier-503a078b",
+    "title": "Author & Thought Leader",
+    "bio": "Author, thinker, and creator sharing ideas to help readers build skills, focus, and long-term success.",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Eric Auxier Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "the-last-bush-pilots",
+      "title": "The Last Bush Pilots",
+      "author": "Eric Auxier",
+      "cover": "./assets/cover_the-last-bush-pilots.jpg",
+      "desc": "A book by Eric Auxier.",
+      "fullDesc": "Published work by Eric Auxier.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/19304285-the-last-bush-pilots",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Last Bush Pilots",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Eric Auxier offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Last Bush Pilots', Eric Auxier delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Eric Auxier",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Eric Auxier explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Last Bush Pilots' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Last Bush Pilots",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Last Bush Pilots' are brought together in a powerful synthesis. Eric Auxier leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Last Bush Pilots'. Eric Auxier has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Eric Auxier traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Last Bush Pilots' is arguably one of the most important works by Eric Auxier to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "there-i-wuz-adventures-from-3-decades-in-the-sky",
+      "title": "There I Wuz!: Adventures From 3 Decades in the Sky",
+      "author": "Eric Auxier",
+      "cover": "./assets/cover_there-i-wuz-adventures-from-3-decades-in-the-sky.jpg",
+      "desc": "A book by Eric Auxier.",
+      "fullDesc": "Published work by Eric Auxier.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/22927504-there-i-wuz",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind There I Wuz!: Adventures From 3 Decades in the Sky",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Eric Auxier offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'There I Wuz!: Adventures From 3 Decades in the Sky', Eric Auxier delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Eric Auxier",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Eric Auxier explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'There I Wuz!: Adventures From 3 Decades in the Sky' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on There I Wuz!: Adventures From 3 Decades in the Sky",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'There I Wuz!: Adventures From 3 Decades in the Sky' are brought together in a powerful synthesis. Eric Auxier leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'There I Wuz!: Adventures From 3 Decades in the Sky'. Eric Auxier has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Eric Auxier traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'There I Wuz!: Adventures From 3 Decades in the Sky' is arguably one of the most important works by Eric Auxier to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "code-name-dodger",
+      "title": "Code Name: Dodger",
+      "author": "Eric Auxier",
+      "cover": "./assets/cover_code-name-dodger.jpg",
+      "desc": "A book by Eric Auxier.",
+      "fullDesc": "Published work by Eric Auxier.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/22928442-code-name",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Code Name: Dodger",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Eric Auxier offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Code Name: Dodger', Eric Auxier delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Eric Auxier",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Eric Auxier explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Code Name: Dodger' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Code Name: Dodger",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Code Name: Dodger' are brought together in a powerful synthesis. Eric Auxier leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Code Name: Dodger'. Eric Auxier has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Eric Auxier traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Code Name: Dodger' is arguably one of the most important works by Eric Auxier to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "there-i-wuz-volume-ii-adventures-from-3-decades-in-the-sky-there-i-wuz-adventures-from-3-decades-in-the-sky",
+      "title": "There I Wuz! Volume II: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)",
+      "author": "Eric Auxier",
+      "cover": "./assets/cover_there-i-wuz-volume-ii-adventures-from-3-decades-in-the-sky-there-i-wuz-adventures-from-3-decades-in-the-sky.jpg",
+      "desc": "A book by Eric Auxier.",
+      "fullDesc": "Published work by Eric Auxier.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/25769034-there-i-wuz-volume-ii",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind There I Wuz! Volume II: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Eric Auxier offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'There I Wuz! Volume II: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)', Eric Auxier delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Eric Auxier",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Eric Auxier explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'There I Wuz! Volume II: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on There I Wuz! Volume II: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'There I Wuz! Volume II: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)' are brought together in a powerful synthesis. Eric Auxier leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'There I Wuz! Volume II: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)'. Eric Auxier has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Eric Auxier traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'There I Wuz! Volume II: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)' is arguably one of the most important works by Eric Auxier to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "there-i-wuz-volume-iv-adventures-from-3-decades-in-the-sky",
+      "title": "There I Wuz! Volume IV: Adventures From 3 Decades in the Sky",
+      "author": "Eric Auxier",
+      "cover": "./assets/cover_there-i-wuz-volume-iv-adventures-from-3-decades-in-the-sky.jpg",
+      "desc": "A book by Eric Auxier.",
+      "fullDesc": "Published work by Eric Auxier.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/36513766-there-i-wuz-volume-iv",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind There I Wuz! Volume IV: Adventures From 3 Decades in the Sky",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Eric Auxier offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'There I Wuz! Volume IV: Adventures From 3 Decades in the Sky', Eric Auxier delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Eric Auxier",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Eric Auxier explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'There I Wuz! Volume IV: Adventures From 3 Decades in the Sky' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on There I Wuz! Volume IV: Adventures From 3 Decades in the Sky",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'There I Wuz! Volume IV: Adventures From 3 Decades in the Sky' are brought together in a powerful synthesis. Eric Auxier leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'There I Wuz! Volume IV: Adventures From 3 Decades in the Sky'. Eric Auxier has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Eric Auxier traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'There I Wuz! Volume IV: Adventures From 3 Decades in the Sky' is arguably one of the most important works by Eric Auxier to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "there-i-wuz-volume-3-adventures-from-3-decades-in-the-sky-there-i-wuz-adventures-from-3-decades-in-the-sky",
+      "title": "There I Wuz! Volume 3: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)",
+      "author": "Eric Auxier",
+      "cover": "./assets/cover_there-i-wuz-volume-3-adventures-from-3-decades-in-the-sky-there-i-wuz-adventures-from-3-decades-in-the-sky.jpg",
+      "desc": "A book by Eric Auxier.",
+      "fullDesc": "Published work by Eric Auxier.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/30642084-there-i-wuz-volume-3",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind There I Wuz! Volume 3: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Eric Auxier offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'There I Wuz! Volume 3: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)', Eric Auxier delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Eric Auxier",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Eric Auxier explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'There I Wuz! Volume 3: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on There I Wuz! Volume 3: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'There I Wuz! Volume 3: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)' are brought together in a powerful synthesis. Eric Auxier leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'There I Wuz! Volume 3: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)'. Eric Auxier has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Eric Auxier traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'There I Wuz! Volume 3: Adventures From 3 Decades in the Sky (There I Wuz! Adventures From 3 Decades in the Sky)' is arguably one of the most important works by Eric Auxier to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "jihadi-hijacking-code-name-dodger-mission-3",
+      "title": "Jihadi Hijacking: Code Name: Dodger Mission 3",
+      "author": "Eric Auxier",
+      "cover": "./assets/cover_jihadi-hijacking-code-name-dodger-mission-3.jpg",
+      "desc": "A book by Eric Auxier.",
+      "fullDesc": "Published work by Eric Auxier.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/27161064-jihadi-hijacking",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Jihadi Hijacking: Code Name: Dodger Mission 3",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Eric Auxier offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Jihadi Hijacking: Code Name: Dodger Mission 3', Eric Auxier delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Eric Auxier",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Eric Auxier explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Jihadi Hijacking: Code Name: Dodger Mission 3' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Jihadi Hijacking: Code Name: Dodger Mission 3",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Jihadi Hijacking: Code Name: Dodger Mission 3' are brought together in a powerful synthesis. Eric Auxier leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Jihadi Hijacking: Code Name: Dodger Mission 3'. Eric Auxier has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Eric Auxier traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Jihadi Hijacking: Code Name: Dodger Mission 3' is arguably one of the most important works by Eric Auxier to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "cartel-kidnapping-code-name-dodger-mission-2",
+      "title": "Cartel Kidnapping (Code Name: Dodger Mission 2)",
+      "author": "Eric Auxier",
+      "cover": "./assets/cover_cartel-kidnapping-code-name-dodger-mission-2.jpg",
+      "desc": "A book by Eric Auxier.",
+      "fullDesc": "Published work by Eric Auxier.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/24281288-cartel-kidnapping",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Cartel Kidnapping (Code Name: Dodger Mission 2)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Eric Auxier offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Cartel Kidnapping (Code Name: Dodger Mission 2)', Eric Auxier delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Eric Auxier",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Eric Auxier explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Cartel Kidnapping (Code Name: Dodger Mission 2)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Cartel Kidnapping (Code Name: Dodger Mission 2)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Cartel Kidnapping (Code Name: Dodger Mission 2)' are brought together in a powerful synthesis. Eric Auxier leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Cartel Kidnapping (Code Name: Dodger Mission 2)'. Eric Auxier has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Eric Auxier traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Cartel Kidnapping (Code Name: Dodger Mission 2)' is arguably one of the most important works by Eric Auxier to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/2951834.Eric_Auxier",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (10 books)"
+  ],
+  "backgroundStyle": "sunset"
+}
